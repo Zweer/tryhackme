@@ -8,5 +8,16 @@
     "tools": ["Browser", "DevTools"],
     "status": "done",
     "url": "https://tryhackme.com/room/neighbour"
+  },
+  {
+    "name": "OpenVPN",
+    "slug": "openvpn",
+    "difficulty": "easy",
+    "topic": "Setup",
+    "tags": ["setup"],
+    "tools": ["OpenVPN"],
+    "status": "done",
+    "writeup": false,
+    "url": "https://tryhackme.com/room/openvpn"
   }
 ]

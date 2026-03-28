@@ -66,6 +66,11 @@ MIT
 - `in-progress` → 🔄
 - `todo` → ⬜
 
+### 4. Filtering
+
+Rooms with `"writeup": false` are excluded from the README.
+They exist in rooms.json only for progress tracking.
+
 ### 4. Sorting
 
 Within each difficulty section, sort by status (done first, then in-progress, then todo), then alphabetically.
