@@ -69,5 +69,15 @@
     "tools": ["nmap", "netcat"],
     "status": "todo",
     "url": "https://tryhackme.com/room/jpgchat"
+  },
+  {
+    "name": "Crack the Hash",
+    "slug": "crackthehash",
+    "difficulty": "easy",
+    "topic": "Hash Cracking",
+    "tags": ["cryptography"],
+    "tools": ["hashcat", "john", "hash-identifier"],
+    "status": "in-progress",
+    "url": "https://tryhackme.com/room/crackthehash"
   }
 ]

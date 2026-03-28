@@ -16,6 +16,7 @@ Personal writeups for [TryHackMe](https://tryhackme.com/) rooms — documenting 
 | 🔄 | [VulnNet: Node](easy/vulnnetnode/) | Node.js Deserialization | [tryhackme.com/room/vulnnetnode](https://tryhackme.com/room/vulnnetnode) |
 | ✅ | [Agent T](easy/agentt/) | PHP RCE | [tryhackme.com/room/agentt](https://tryhackme.com/room/agentt) |
 | ⬜ | [JPGChat](easy/jpgchat/) | Python Command Injection | [tryhackme.com/room/jpgchat](https://tryhackme.com/room/jpgchat) |
+| 🔄 | [Crack the Hash](easy/crackthehash/) | Hash Cracking | [tryhackme.com/room/crackthehash](https://tryhackme.com/room/crackthehash) |
 
 ## Structure
 
