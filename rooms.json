@@ -57,7 +57,7 @@
     "topic": "PHP RCE (CVE-2024-4577)",
     "tags": ["web", "linux"],
     "tools": ["nmap"],
-    "status": "in-progress",
+    "status": "done",
     "url": "https://tryhackme.com/room/agentt"
   }
 ]
