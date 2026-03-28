@@ -18,6 +18,12 @@ Personal writeups for [TryHackMe](https://tryhackme.com/) rooms — documenting 
 | ⬜ | [JPGChat](easy/jpgchat/) | Python Command Injection | [tryhackme.com/room/jpgchat](https://tryhackme.com/room/jpgchat) |
 | ✅ | [Crack the Hash](easy/crackthehash/) | Hash Cracking | [tryhackme.com/room/crackthehash](https://tryhackme.com/room/crackthehash) |
 
+### Medium
+
+| Status | Room | Topic | Link |
+|--------|------|-------|------|
+| 🔄 | [Memory Forensics](medium/memoryforensics/) | Memory Forensics | [tryhackme.com/room/memoryforensics](https://tryhackme.com/room/memoryforensics) |
+
 ## Structure
 
 Each writeup follows the same template:
