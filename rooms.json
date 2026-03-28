@@ -49,5 +49,15 @@
     "tools": ["nmap", "Burp Suite", "node-serialize"],
     "status": "in-progress",
     "url": "https://tryhackme.com/room/vulnnetnode"
+  },
+  {
+    "name": "Agent T",
+    "slug": "agentt",
+    "difficulty": "easy",
+    "topic": "PHP RCE (CVE-2024-4577)",
+    "tags": ["web", "linux"],
+    "tools": ["nmap"],
+    "status": "in-progress",
+    "url": "https://tryhackme.com/room/agentt"
   }
 ]

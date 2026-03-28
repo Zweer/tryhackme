@@ -14,6 +14,7 @@ Personal writeups for [TryHackMe](https://tryhackme.com/) rooms — documenting 
 | ✅ | [Dig Dug](easy/digdug/) | DNS | [tryhackme.com/room/digdug](https://tryhackme.com/room/digdug) |
 | ✅ | [CyberHeroes](easy/cyberheroes/) | Client-Side Authentication | [tryhackme.com/room/cyberheroes](https://tryhackme.com/room/cyberheroes) |
 | 🔄 | [VulnNet: Node](easy/vulnnetnode/) | Node.js Deserialization | [tryhackme.com/room/vulnnetnode](https://tryhackme.com/room/vulnnetnode) |
+| 🔄 | [Agent T](easy/agentt/) | PHP RCE | [tryhackme.com/room/agentt](https://tryhackme.com/room/agentt) |
 
 ## Structure
 
