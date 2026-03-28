@@ -77,7 +77,7 @@
     "topic": "Hash Cracking",
     "tags": ["cryptography"],
     "tools": ["hashcat", "john", "hash-identifier"],
-    "status": "in-progress",
+    "status": "done",
     "url": "https://tryhackme.com/room/crackthehash"
   }
 ]
