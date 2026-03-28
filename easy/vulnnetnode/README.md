@@ -8,6 +8,8 @@
 | **Tools** | nmap, Burp Suite, node-serialize |
 | **Tags** | `web`, `linux`, `privesc` |
 
+> ⚠️ Requires a reverse shell — needs working netcat listener setup (VPN in WSL or native Linux).
+
 ## Description
 
 VulnNet Entertainment has moved its infrastructure and is confident no breach will happen again. The goal is to prove otherwise by exploiting a Node.js application and escalating privileges.

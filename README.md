@@ -15,6 +15,7 @@ Personal writeups for [TryHackMe](https://tryhackme.com/) rooms — documenting 
 | ✅ | [CyberHeroes](easy/cyberheroes/) | Client-Side Authentication | [tryhackme.com/room/cyberheroes](https://tryhackme.com/room/cyberheroes) |
 | 🔄 | [VulnNet: Node](easy/vulnnetnode/) | Node.js Deserialization | [tryhackme.com/room/vulnnetnode](https://tryhackme.com/room/vulnnetnode) |
 | ✅ | [Agent T](easy/agentt/) | PHP RCE | [tryhackme.com/room/agentt](https://tryhackme.com/room/agentt) |
+| ⬜ | [JPGChat](easy/jpgchat/) | Python Command Injection | [tryhackme.com/room/jpgchat](https://tryhackme.com/room/jpgchat) |
 
 ## Structure
 

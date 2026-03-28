@@ -59,5 +59,15 @@
     "tools": ["nmap"],
     "status": "done",
     "url": "https://tryhackme.com/room/agentt"
+  },
+  {
+    "name": "JPGChat",
+    "slug": "jpgchat",
+    "difficulty": "easy",
+    "topic": "Python Command Injection",
+    "tags": ["linux", "privesc", "osint"],
+    "tools": ["nmap", "netcat"],
+    "status": "todo",
+    "url": "https://tryhackme.com/room/jpgchat"
   }
 ]
