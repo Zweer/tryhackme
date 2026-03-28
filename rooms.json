@@ -29,5 +29,15 @@
     "tools": ["dig"],
     "status": "done",
     "url": "https://tryhackme.com/room/digdug"
+  },
+  {
+    "name": "CyberHeroes",
+    "slug": "cyberheroes",
+    "difficulty": "easy",
+    "topic": "Client-Side Authentication",
+    "tags": ["web"],
+    "tools": ["Browser", "DevTools"],
+    "status": "done",
+    "url": "https://tryhackme.com/room/cyberheroes"
   }
 ]
