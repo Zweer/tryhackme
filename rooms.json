@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Neighbour",
+    "slug": "neighbour",
+    "difficulty": "easy",
+    "topic": "IDOR",
+    "tags": ["web"],
+    "tools": ["Browser", "DevTools"],
+    "status": "done",
+    "url": "https://tryhackme.com/room/neighbour"
+  }
+]
