@@ -39,5 +39,15 @@
     "tools": ["Browser", "DevTools"],
     "status": "done",
     "url": "https://tryhackme.com/room/cyberheroes"
+  },
+  {
+    "name": "VulnNet: Node",
+    "slug": "vulnnetnode",
+    "difficulty": "easy",
+    "topic": "Node.js Deserialization",
+    "tags": ["web", "linux", "privesc"],
+    "tools": ["nmap", "Burp Suite", "node-serialize"],
+    "status": "in-progress",
+    "url": "https://tryhackme.com/room/vulnnetnode"
   }
 ]

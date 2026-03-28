@@ -13,6 +13,7 @@ Personal writeups for [TryHackMe](https://tryhackme.com/) rooms — documenting 
 | ✅ | [Neighbour](easy/neighbour/) | IDOR | [tryhackme.com/room/neighbour](https://tryhackme.com/room/neighbour) |
 | ✅ | [Dig Dug](easy/digdug/) | DNS | [tryhackme.com/room/digdug](https://tryhackme.com/room/digdug) |
 | ✅ | [CyberHeroes](easy/cyberheroes/) | Client-Side Authentication | [tryhackme.com/room/cyberheroes](https://tryhackme.com/room/cyberheroes) |
+| 🔄 | [VulnNet: Node](easy/vulnnetnode/) | Node.js Deserialization | [tryhackme.com/room/vulnnetnode](https://tryhackme.com/room/vulnnetnode) |
 
 ## Structure
 
