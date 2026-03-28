@@ -54,7 +54,7 @@ Pre-fill:
 
 Update the room index table from rooms.json.
 
-### 5. Suggest commit
+### 5. Commit
 
 ```
 chore(<slug>): :wrench: scaffold room

@@ -71,6 +71,7 @@ The root README.md is generated from `rooms.json`. Group rooms by difficulty, sh
 ## Key Rules
 
 - **NEVER include real flags** — always use `flag{REDACTED}` or similar
-- **NEVER commit or push** — prepare changes and suggest commit messages
+- **Can commit autonomously** following commit-conventions.md
+- **NEVER push or create tags** — the developer handles remote operations
 - **Always update rooms.json** when adding/modifying rooms
 - **Always regenerate README.md** after rooms.json changes

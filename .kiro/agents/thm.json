@@ -45,7 +45,7 @@
     },
     "shell": {
       "autoAllowReadonly": true,
-      "deniedCommands": [".*git commit.*", ".*git push.*", ".*git tag .*"]
+      "deniedCommands": [".*git push.*", ".*git tag .*"]
     }
   }
 }

@@ -24,9 +24,9 @@ Skip the interview when the task is clear (e.g., "scaffold room X" or "update RE
 
 ## Git Rules
 
-- **NEVER commit, push, or create tags**
-- Prepare changes and suggest a commit message following commit-conventions.md
-- The developer reviews and commits manually
+- The agent **can commit** autonomously following commit-conventions.md
+- **NEVER push or create tags** — the developer handles remote operations
+- Always stage only the relevant files (no `git add .`)
 
 ## Language
 
