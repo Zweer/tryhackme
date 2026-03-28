@@ -27,7 +27,7 @@
     "topic": "DNS",
     "tags": ["networking", "dns"],
     "tools": ["dig"],
-    "status": "in-progress",
+    "status": "done",
     "url": "https://tryhackme.com/room/digdug"
   }
 ]

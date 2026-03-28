@@ -11,7 +11,7 @@ Personal writeups for [TryHackMe](https://tryhackme.com/) rooms — documenting 
 | Status | Room | Topic | Link |
 |--------|------|-------|------|
 | ✅ | [Neighbour](easy/neighbour/) | IDOR | [tryhackme.com/room/neighbour](https://tryhackme.com/room/neighbour) |
-| 🔄 | [Dig Dug](easy/digdug/) | DNS | [tryhackme.com/room/digdug](https://tryhackme.com/room/digdug) |
+| ✅ | [Dig Dug](easy/digdug/) | DNS | [tryhackme.com/room/digdug](https://tryhackme.com/room/digdug) |
 
 ## Structure
 
